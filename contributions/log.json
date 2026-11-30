@@ -132,8 +132,15 @@
       "topic": "Studied question answering systems",
       "tip": "Tip: Write tests before refactoring legacy code.",
       "streak": 19
+    },
+    {
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T21:39:02.341028+00:00",
+      "topic": "Studied reinforcement learning reward shaping",
+      "tip": "Tip: Use `torch.no_grad()` during inference to save memory.",
+      "streak": 20
     }
   ],
-  "streak": 19,
-  "total_commits": 19
+  "streak": 20,
+  "total_commits": 20
 }
