@@ -139,8 +139,15 @@
       "topic": "Studied reinforcement learning reward shaping",
       "tip": "Tip: Use `torch.no_grad()` during inference to save memory.",
       "streak": 20
+    },
+    {
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T06:07:13.575643+00:00",
+      "topic": "Reviewed coreference resolution techniques",
+      "tip": "Tip: Use type hints -- future you will thank present you.",
+      "streak": 1
     }
   ],
-  "streak": 20,
-  "total_commits": 20
+  "streak": 1,
+  "total_commits": 21
 }
