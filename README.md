@@ -3,7 +3,7 @@
 > Automatically generated NLP and ML projects for continuous learning.
 > New project added daily via GitHub Actions.
 
-## Projects (23 total)
+## Projects (24 total)
 
 | Date | Project | Tags |
 |------|---------|------|
@@ -13,6 +13,7 @@
 | 2026-12-02 | [Text Normalizer](projects/text_normalizer_20261202/) | `NLP`, `preprocessing`, `unicode` |
 | 2026-11-25 | [Text Normalizer](projects/text_normalizer_20261125/) | `NLP`, `preprocessing`, `unicode` |
 | 2026-11-18 | [Text Normalizer](projects/text_normalizer_20261118/) | `NLP`, `preprocessing`, `unicode` |
+| 2026-12-06 | [Text Classifier](projects/text_classifier_20261206/) | `NLP`, `classification`, `TF-IDF` |
 | 2026-11-29 | [Text Classifier](projects/text_classifier_20261129/) | `NLP`, `classification`, `TF-IDF` |
 | 2026-11-22 | [Text Classifier](projects/text_classifier_20261122/) | `NLP`, `classification`, `TF-IDF` |
 | 2026-11-15 | [Text Classifier](projects/text_classifier_20261115/) | `NLP`, `classification`, `TF-IDF` |
