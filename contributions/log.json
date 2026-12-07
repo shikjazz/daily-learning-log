@@ -174,8 +174,15 @@
       "topic": "Explored sentiment analysis methods",
       "tip": "Tip: Use type hints -- future you will thank present you.",
       "streak": 5
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T22:06:29.956519+00:00",
+      "topic": "Studied computational linguistics formalisms",
+      "tip": "Tip: Keep functions under 20 lines when possible.",
+      "streak": 6
     }
   ],
-  "streak": 5,
-  "total_commits": 25
+  "streak": 6,
+  "total_commits": 26
 }
