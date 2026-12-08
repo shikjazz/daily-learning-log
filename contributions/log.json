@@ -181,8 +181,15 @@
       "topic": "Studied computational linguistics formalisms",
       "tip": "Tip: Keep functions under 20 lines when possible.",
       "streak": 6
+    },
+    {
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T20:50:18.286820+00:00",
+      "topic": "Studied computational linguistics formalisms",
+      "tip": "Tip: Profile your code with `cProfile` before optimizing.",
+      "streak": 7
     }
   ],
-  "streak": 6,
-  "total_commits": 26
+  "streak": 7,
+  "total_commits": 27
 }
