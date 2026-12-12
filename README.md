@@ -3,7 +3,7 @@
 > Automatically generated NLP and ML projects for continuous learning.
 > New project added daily via GitHub Actions.
 
-## Projects (28 total)
+## Projects (29 total)
 
 | Date | Project | Tags |
 |------|---------|------|
@@ -19,6 +19,7 @@
 | 2026-11-29 | [Text Classifier](projects/text_classifier_20261129/) | `NLP`, `classification`, `TF-IDF` |
 | 2026-11-22 | [Text Classifier](projects/text_classifier_20261122/) | `NLP`, `classification`, `TF-IDF` |
 | 2026-11-15 | [Text Classifier](projects/text_classifier_20261115/) | `NLP`, `classification`, `TF-IDF` |
+| 2026-12-12 | [Spell Checker](projects/spell_checker_20261212/) | `NLP`, `spell-checking`, `edit-distance` |
 | 2026-12-05 | [Spell Checker](projects/spell_checker_20261205/) | `NLP`, `spell-checking`, `edit-distance` |
 | 2026-11-28 | [Spell Checker](projects/spell_checker_20261128/) | `NLP`, `spell-checking`, `edit-distance` |
 | 2026-11-21 | [Spell Checker](projects/spell_checker_20261121/) | `NLP`, `spell-checking`, `edit-distance` |
