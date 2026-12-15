@@ -223,8 +223,15 @@
       "topic": "Practiced SQL query optimization",
       "tip": "Tip: Pre-tokenize large datasets offline for faster training.",
       "streak": 4
+    },
+    {
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T05:38:08.024038+00:00",
+      "topic": "Reviewed machine translation evaluation metrics",
+      "tip": "Tip: Use `torch.no_grad()` during inference to save memory.",
+      "streak": 5
     }
   ],
-  "streak": 4,
-  "total_commits": 32
+  "streak": 5,
+  "total_commits": 33
 }

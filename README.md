@@ -3,7 +3,7 @@
 > Automatically generated NLP and ML projects for continuous learning.
 > New project added daily via GitHub Actions.
 
-## Projects (31 total)
+## Projects (32 total)
 
 | Date | Project | Tags |
 |------|---------|------|
@@ -35,6 +35,7 @@
 | 2026-11-27 | [N-gram Language Model](projects/ngram_model_20261127/) | `NLP`, `language-model`, `n-grams`, `statistics` |
 | 2026-11-20 | [N-gram Language Model](projects/ngram_model_20261120/) | `NLP`, `language-model`, `n-grams`, `statistics` |
 | 2026-11-13 | [N-gram Language Model](projects/ngram_model_20261113/) | `NLP`, `language-model`, `n-grams`, `statistics` |
+| 2026-12-15 | [Language Detector](projects/language_detector_20261215/) | `NLP`, `language-detection`, `n-grams` |
 | 2026-12-08 | [Language Detector](projects/language_detector_20261208/) | `NLP`, `language-detection`, `n-grams` |
 | 2026-11-24 | [Language Detector](projects/language_detector_20261124/) | `NLP`, `language-detection`, `n-grams` |
 | 2026-11-17 | [Language Detector](projects/language_detector_20261117/) | `NLP`, `language-detection`, `n-grams` |
