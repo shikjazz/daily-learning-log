@@ -3,7 +3,7 @@
 > Automatically generated NLP and ML projects for continuous learning.
 > New project added daily via GitHub Actions.
 
-## Projects (40 total)
+## Projects (41 total)
 
 | Date | Project | Tags |
 |------|---------|------|
@@ -31,6 +31,7 @@
 | 2026-11-28 | [Spell Checker](projects/spell_checker_20261128/) | `NLP`, `spell-checking`, `edit-distance` |
 | 2026-11-21 | [Spell Checker](projects/spell_checker_20261121/) | `NLP`, `spell-checking`, `edit-distance` |
 | 2026-11-14 | [Spell Checker](projects/spell_checker_20261114/) | `NLP`, `spell-checking`, `edit-distance` |
+| 2026-12-24 | [Lexicon-Based Sentiment](projects/sentiment_lexicon_20261224/) | `NLP`, `sentiment`, `lexicon` |
 | 2026-12-17 | [Lexicon-Based Sentiment](projects/sentiment_lexicon_20261217/) | `NLP`, `sentiment`, `lexicon` |
 | 2026-12-03 | [Lexicon-Based Sentiment](projects/sentiment_lexicon_20261203/) | `NLP`, `sentiment`, `lexicon` |
 | 2026-11-26 | [Lexicon-Based Sentiment](projects/sentiment_lexicon_20261126/) | `NLP`, `sentiment`, `lexicon` |

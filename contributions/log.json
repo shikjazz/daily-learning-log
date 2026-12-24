@@ -286,8 +286,15 @@
       "topic": "Studied question answering systems",
       "tip": "Tip: Read the error message before Googling it.",
       "streak": 13
+    },
+    {
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T15:54:27.059427+00:00",
+      "topic": "Practiced REST API design patterns",
+      "tip": "Tip: `git stash` is your friend when switching contexts.",
+      "streak": 14
     }
   ],
-  "streak": 13,
-  "total_commits": 41
+  "streak": 14,
+  "total_commits": 42
 }
