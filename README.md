@@ -3,7 +3,7 @@
 > Automatically generated NLP and ML projects for continuous learning.
 > New project added daily via GitHub Actions.
 
-## Projects (41 total)
+## Projects (42 total)
 
 | Date | Project | Tags |
 |------|---------|------|
@@ -37,6 +37,7 @@
 | 2026-11-26 | [Lexicon-Based Sentiment](projects/sentiment_lexicon_20261126/) | `NLP`, `sentiment`, `lexicon` |
 | 2026-11-19 | [Lexicon-Based Sentiment](projects/sentiment_lexicon_20261119/) | `NLP`, `sentiment`, `lexicon` |
 | 2026-11-12 | [Lexicon-Based Sentiment](projects/sentiment_lexicon_20261112/) | `NLP`, `sentiment`, `lexicon` |
+| 2026-12-25 | [N-gram Language Model](projects/ngram_model_20261225/) | `NLP`, `language-model`, `n-grams`, `statistics` |
 | 2026-12-18 | [N-gram Language Model](projects/ngram_model_20261218/) | `NLP`, `language-model`, `n-grams`, `statistics` |
 | 2026-12-11 | [N-gram Language Model](projects/ngram_model_20261211/) | `NLP`, `language-model`, `n-grams`, `statistics` |
 | 2026-12-04 | [N-gram Language Model](projects/ngram_model_20261204/) | `NLP`, `language-model`, `n-grams`, `statistics` |

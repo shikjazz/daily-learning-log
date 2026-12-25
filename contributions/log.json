@@ -293,8 +293,15 @@
       "topic": "Practiced REST API design patterns",
       "tip": "Tip: `git stash` is your friend when switching contexts.",
       "streak": 14
+    },
+    {
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T15:57:24.258365+00:00",
+      "topic": "Practiced data structure implementations",
+      "tip": "Tip: Read the error message before Googling it.",
+      "streak": 15
     }
   ],
-  "streak": 14,
-  "total_commits": 42
+  "streak": 15,
+  "total_commits": 43
 }
