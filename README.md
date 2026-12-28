@@ -3,10 +3,11 @@
 > Automatically generated NLP and ML projects for continuous learning.
 > New project added daily via GitHub Actions.
 
-## Projects (44 total)
+## Projects (45 total)
 
 | Date | Project | Tags |
 |------|---------|------|
+| 2026-12-28 | [Word Embedding Similarity](projects/word_embeddings_20261228/) | `NLP`, `embeddings`, `word2vec` |
 | 2026-12-21 | [Word Embedding Similarity](projects/word_embeddings_20261221/) | `NLP`, `embeddings`, `word2vec` |
 | 2026-12-14 | [Word Embedding Similarity](projects/word_embeddings_20261214/) | `NLP`, `embeddings`, `word2vec` |
 | 2026-12-07 | [Word Embedding Similarity](projects/word_embeddings_20261207/) | `NLP`, `embeddings`, `word2vec` |
